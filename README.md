@@ -12,7 +12,28 @@ This repository contains basic Java programs created for learning and practice.
 - Multiplication Program
 - Prime Number Program
 - Switch Case Program
--InsertionSort
+- Realtime problems using conditional and control Statements
+- basic applications
+- Datatypes
+- Operators
+- Variables
+- Arrays
+- Matrix
+- Strings
+- Basic Mathematical calculations
+- Sortings
+- Classes
+- AccessControls
+- Using Final
+- Constructors
+- Inheritence
+- Run Time and Compile Time Polymorphism
+- Abstraction
+- Exceptions
+- Threads
+- Thread Priorities
+- Using sleep
+
 ## Technologies Used
 - Java
 - Git
